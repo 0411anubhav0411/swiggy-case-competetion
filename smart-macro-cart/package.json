@@ -1,0 +1,33 @@
+{
+  "name": "smart-macro-cart",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22.13"
+  },
+  "scripts": {
+    "setup": "node --import tsx src/offline/ingest.ts",
+    "dev": "concurrently -k -n api,web \"node --watch --import tsx src/server/index.ts\" \"vite --host 127.0.0.1\"",
+    "build": "tsc --noEmit && vite build",
+    "start": "node --import tsx src/server/index.ts",
+    "test": "node --import tsx --test tests/*.test.ts",
+    "typecheck": "tsc --noEmit",
+    "test:api": "node scripts/smoke-api.mjs"
+  },
+  "dependencies": {
+    "@vitejs/plugin-react": "4.3.4",
+    "concurrently": "9.1.2",
+    "react": "19.0.0",
+    "react-dom": "19.0.0",
+    "tsx": "4.19.3",
+    "vite": "6.2.6",
+    "zod": "3.24.2"
+  },
+  "devDependencies": {
+    "@types/node": "22.15.3",
+    "@types/react": "19.0.10",
+    "@types/react-dom": "19.0.4",
+    "typescript": "5.8.3"
+  }
+}

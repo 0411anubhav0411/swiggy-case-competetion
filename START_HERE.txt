@@ -1,0 +1,10 @@
+MacroFit Campus by blud booster
+Punjab Engineering College, Chandigarh
+
+To run the exact competition demo, extract this ZIP and open campus-demo/index.html in Chrome. No installation is needed. The video is campus-demo/walkthrough.mp4.
+
+Select Edit and set the budget to 180 rupees. Pick Veg only, add the Rajma rice bowl and then Plain dahi. Confirm the simulated order and mark it as eaten.
+
+Campus test lets participating students compare two sample menus. The browser stores test results locally. Use the same device and export the results after your session. No real orders or payments occur.
+
+The separate smart-macro-cart folder contains the full-stack React and TypeScript reference implementation, sample menu, scoring tests, offline ingestion and API specification. See its README.md for setup. The competition demo runs independently and uses its own simulated menu.

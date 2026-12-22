@@ -1,0 +1,994 @@
+[
+  {
+    "id": "paneer-tikka",
+    "name": "Paneer tikka",
+    "restaurantId": "tandoor-&-co.",
+    "restaurant": "Tandoor & Co.",
+    "category": "Grill",
+    "price": 169,
+    "serving": "6 pieces",
+    "confidence": "mapped",
+    "veg": true,
+    "jain": false,
+    "allergens": [
+      "milk"
+    ],
+    "allergensKnown": true,
+    "description": "Chargrilled cottage cheese with capsicum.",
+    "modifiers": [
+      {
+        "id": "less-oil",
+        "label": "Less oil, where available",
+        "group": "cooking",
+        "delta": {
+          "kcal": -72,
+          "protein": 0,
+          "carbs": 0,
+          "fat": -8,
+          "fiber": 0
+        },
+        "bounds": {
+          "min": {
+            "kcal": -99,
+            "protein": 0,
+            "carbs": 0,
+            "fat": -11,
+            "fiber": 0
+          },
+          "max": {
+            "kcal": -45,
+            "protein": 0,
+            "carbs": 0,
+            "fat": -5,
+            "fiber": 0
+          }
+        },
+        "priceDelta": 0,
+        "addedAllergens": [],
+        "veg": true,
+        "jain": true
+      }
+    ],
+    "active": true,
+    "restaurantActive": true,
+    "nutrition": {
+      "kcal": 340,
+      "protein": 25,
+      "carbs": 13,
+      "fat": 22,
+      "fiber": 3
+    }
+  },
+  {
+    "id": "chicken-tikka",
+    "name": "Chicken tikka",
+    "restaurantId": "tandoor-&-co.",
+    "restaurant": "Tandoor & Co.",
+    "category": "Grill",
+    "price": 189,
+    "serving": "180 g",
+    "confidence": "exact",
+    "veg": false,
+    "jain": false,
+    "allergens": [
+      "milk"
+    ],
+    "allergensKnown": true,
+    "description": "Tandoor-grilled chicken with spices.",
+    "modifiers": [
+      {
+        "id": "less-oil",
+        "label": "Less oil, where available",
+        "group": "cooking",
+        "delta": {
+          "kcal": -72,
+          "protein": 0,
+          "carbs": 0,
+          "fat": -8,
+          "fiber": 0
+        },
+        "bounds": {
+          "min": {
+            "kcal": -99,
+            "protein": 0,
+            "carbs": 0,
+            "fat": -11,
+            "fiber": 0
+          },
+          "max": {
+            "kcal": -45,
+            "protein": 0,
+            "carbs": 0,
+            "fat": -5,
+            "fiber": 0
+          }
+        },
+        "priceDelta": 0,
+        "addedAllergens": [],
+        "veg": true,
+        "jain": true
+      }
+    ],
+    "active": true,
+    "restaurantActive": true,
+    "nutrition": {
+      "kcal": 290,
+      "protein": 39,
+      "carbs": 8,
+      "fat": 11,
+      "fiber": 1
+    }
+  },
+  {
+    "id": "rajma-rice",
+    "name": "Rajma rice bowl",
+    "restaurantId": "campus-kitchen",
+    "restaurant": "Campus Kitchen",
+    "category": "Rice bowl",
+    "price": 119,
+    "serving": "380 g",
+    "confidence": "mapped",
+    "veg": true,
+    "jain": false,
+    "allergens": [],
+    "allergensKnown": true,
+    "description": "Kidney beans, steamed rice and spices.",
+    "modifiers": [
+      {
+        "id": "less-rice",
+        "label": "Half rice",
+        "group": "portion",
+        "delta": {
+          "kcal": -120,
+          "protein": -2,
+          "carbs": -26,
+          "fat": -0.5,
+          "fiber": -0.5
+        },
+        "bounds": {
+          "min": {
+            "kcal": -135,
+            "protein": -2.5,
+            "carbs": -29,
+            "fat": -0.8,
+            "fiber": -0.8
+          },
+          "max": {
+            "kcal": -105,
+            "protein": -1.5,
+            "carbs": -23,
+            "fat": -0.2,
+            "fiber": -0.2
+          }
+        },
+        "priceDelta": -10,
+        "addedAllergens": [],
+        "veg": true,
+        "jain": true
+      },
+      {
+        "id": "less-oil",
+        "label": "Less oil, where available",
+        "group": "cooking",
+        "delta": {
+          "kcal": -72,
+          "protein": 0,
+          "carbs": 0,
+          "fat": -8,
+          "fiber": 0
+        },
+        "bounds": {
+          "min": {
+            "kcal": -99,
+            "protein": 0,
+            "carbs": 0,
+            "fat": -11,
+            "fiber": 0
+          },
+          "max": {
+            "kcal": -45,
+            "protein": 0,
+            "carbs": 0,
+            "fat": -5,
+            "fiber": 0
+          }
+        },
+        "priceDelta": 0,
+        "addedAllergens": [],
+        "veg": true,
+        "jain": true
+      }
+    ],
+    "active": true,
+    "restaurantActive": true,
+    "nutrition": {
+      "kcal": 515,
+      "protein": 19,
+      "carbs": 81,
+      "fat": 13,
+      "fiber": 12
+    }
+  },
+  {
+    "id": "chole-rice",
+    "name": "Chole rice bowl",
+    "restaurantId": "campus-kitchen",
+    "restaurant": "Campus Kitchen",
+    "category": "Rice bowl",
+    "price": 119,
+    "serving": "380 g",
+    "confidence": "estimated",
+    "veg": true,
+    "jain": false,
+    "allergens": [],
+    "allergensKnown": true,
+    "description": "Chickpea curry over rice.",
+    "modifiers": [
+      {
+        "id": "less-rice",
+        "label": "Half rice",
+        "group": "portion",
+        "delta": {
+          "kcal": -120,
+          "protein": -2,
+          "carbs": -26,
+          "fat": -0.5,
+          "fiber": -0.5
+        },
+        "bounds": {
+          "min": {
+            "kcal": -135,
+            "protein": -2.5,
+            "carbs": -29,
+            "fat": -0.8,
+            "fiber": -0.8
+          },
+          "max": {
+            "kcal": -105,
+            "protein": -1.5,
+            "carbs": -23,
+            "fat": -0.2,
+            "fiber": -0.2
+          }
+        },
+        "priceDelta": -10,
+        "addedAllergens": [],
+        "veg": true,
+        "jain": true
+      },
+      {
+        "id": "less-oil",
+        "label": "Less oil, where available",
+        "group": "cooking",
+        "delta": {
+          "kcal": -72,
+          "protein": 0,
+          "carbs": 0,
+          "fat": -8,
+          "fiber": 0
+        },
+        "bounds": {
+          "min": {
+            "kcal": -99,
+            "protein": 0,
+            "carbs": 0,
+            "fat": -11,
+            "fiber": 0
+          },
+          "max": {
+            "kcal": -45,
+            "protein": 0,
+            "carbs": 0,
+            "fat": -5,
+            "fiber": 0
+          }
+        },
+        "priceDelta": 0,
+        "addedAllergens": [],
+        "veg": true,
+        "jain": true
+      }
+    ],
+    "active": true,
+    "restaurantActive": true,
+    "nutrition": {
+      "kcal": 560,
+      "protein": 18,
+      "carbs": 85,
+      "fat": 18,
+      "fiber": 12
+    }
+  },
+  {
+    "id": "chicken-biryani",
+    "name": "Chicken biryani",
+    "restaurantId": "biryani-house",
+    "restaurant": "Biryani House",
+    "category": "Rice bowl",
+    "price": 199,
+    "serving": "420 g",
+    "confidence": "estimated",
+    "veg": false,
+    "jain": false,
+    "allergens": [
+      "milk"
+    ],
+    "allergensKnown": true,
+    "description": "Fragrant rice with chicken and spices.",
+    "modifiers": [
+      {
+        "id": "half",
+        "label": "Half portion",
+        "group": "portion",
+        "delta": {
+          "kcal": -225,
+          "protein": -9,
+          "carbs": -27,
+          "fat": -8,
+          "fiber": -2
+        },
+        "bounds": {
+          "min": {
+            "kcal": -250,
+            "protein": -11,
+            "carbs": -31,
+            "fat": -10,
+            "fiber": -2.5
+          },
+          "max": {
+            "kcal": -200,
+            "protein": -7,
+            "carbs": -23,
+            "fat": -6,
+            "fiber": -1.5
+          }
+        },
+        "priceDelta": -35,
+        "addedAllergens": [],
+        "veg": true,
+        "jain": true
+      },
+      {
+        "id": "less-oil",
+        "label": "Less oil, where available",
+        "group": "cooking",
+        "delta": {
+          "kcal": -72,
+          "protein": 0,
+          "carbs": 0,
+          "fat": -8,
+          "fiber": 0
+        },
+        "bounds": {
+          "min": {
+            "kcal": -99,
+            "protein": 0,
+            "carbs": 0,
+            "fat": -11,
+            "fiber": 0
+          },
+          "max": {
+            "kcal": -45,
+            "protein": 0,
+            "carbs": 0,
+            "fat": -5,
+            "fiber": 0
+          }
+        },
+        "priceDelta": 0,
+        "addedAllergens": [],
+        "veg": true,
+        "jain": true
+      }
+    ],
+    "active": true,
+    "restaurantActive": true,
+    "nutrition": {
+      "kcal": 690,
+      "protein": 32,
+      "carbs": 85,
+      "fat": 25,
+      "fiber": 4
+    }
+  },
+  {
+    "id": "veg-thali",
+    "name": "Homestyle veg thali",
+    "restaurantId": "campus-kitchen",
+    "restaurant": "Campus Kitchen",
+    "category": "Thali",
+    "price": 159,
+    "serving": "1 tray",
+    "confidence": "mapped",
+    "veg": true,
+    "jain": false,
+    "allergens": [
+      "wheat",
+      "milk"
+    ],
+    "allergensKnown": true,
+    "description": "Dal, sabzi, two rotis, rice and curd.",
+    "modifiers": [
+      {
+        "id": "half",
+        "label": "Half portion",
+        "group": "portion",
+        "delta": {
+          "kcal": -225,
+          "protein": -9,
+          "carbs": -27,
+          "fat": -8,
+          "fiber": -2
+        },
+        "bounds": {
+          "min": {
+            "kcal": -250,
+            "protein": -11,
+            "carbs": -31,
+            "fat": -10,
+            "fiber": -2.5
+          },
+          "max": {
+            "kcal": -200,
+            "protein": -7,
+            "carbs": -23,
+            "fat": -6,
+            "fiber": -1.5
+          }
+        },
+        "priceDelta": -35,
+        "addedAllergens": [],
+        "veg": true,
+        "jain": true
+      },
+      {
+        "id": "less-oil",
+        "label": "Less oil, where available",
+        "group": "cooking",
+        "delta": {
+          "kcal": -72,
+          "protein": 0,
+          "carbs": 0,
+          "fat": -8,
+          "fiber": 0
+        },
+        "bounds": {
+          "min": {
+            "kcal": -99,
+            "protein": 0,
+            "carbs": 0,
+            "fat": -11,
+            "fiber": 0
+          },
+          "max": {
+            "kcal": -45,
+            "protein": 0,
+            "carbs": 0,
+            "fat": -5,
+            "fiber": 0
+          }
+        },
+        "priceDelta": 0,
+        "addedAllergens": [],
+        "veg": true,
+        "jain": true
+      }
+    ],
+    "active": true,
+    "restaurantActive": true,
+    "nutrition": {
+      "kcal": 680,
+      "protein": 23,
+      "carbs": 96,
+      "fat": 23,
+      "fiber": 14
+    }
+  },
+  {
+    "id": "jain-dal",
+    "name": "Jain dal & roti",
+    "restaurantId": "campus-kitchen",
+    "restaurant": "Campus Kitchen",
+    "category": "Thali",
+    "price": 129,
+    "serving": "1 bowl + 2 rotis",
+    "confidence": "mapped",
+    "veg": true,
+    "jain": true,
+    "allergens": [
+      "wheat"
+    ],
+    "allergensKnown": true,
+    "description": "Dal without onion, garlic or root vegetables.",
+    "modifiers": [
+      {
+        "id": "less-oil",
+        "label": "Less oil, where available",
+        "group": "cooking",
+        "delta": {
+          "kcal": -72,
+          "protein": 0,
+          "carbs": 0,
+          "fat": -8,
+          "fiber": 0
+        },
+        "bounds": {
+          "min": {
+            "kcal": -99,
+            "protein": 0,
+            "carbs": 0,
+            "fat": -11,
+            "fiber": 0
+          },
+          "max": {
+            "kcal": -45,
+            "protein": 0,
+            "carbs": 0,
+            "fat": -5,
+            "fiber": 0
+          }
+        },
+        "priceDelta": 0,
+        "addedAllergens": [],
+        "veg": true,
+        "jain": true
+      }
+    ],
+    "active": true,
+    "restaurantActive": true,
+    "nutrition": {
+      "kcal": 410,
+      "protein": 18,
+      "carbs": 60,
+      "fat": 12,
+      "fiber": 9
+    }
+  },
+  {
+    "id": "moong-chilla",
+    "name": "Moong dal chilla",
+    "restaurantId": "green-bowl",
+    "restaurant": "Green Bowl",
+    "category": "Breakfast",
+    "price": 109,
+    "serving": "2 chillas",
+    "confidence": "mapped",
+    "veg": true,
+    "jain": true,
+    "allergens": [],
+    "allergensKnown": true,
+    "description": "Moong pancakes, no onion or garlic.",
+    "modifiers": [
+      {
+        "id": "less-oil",
+        "label": "Less oil, where available",
+        "group": "cooking",
+        "delta": {
+          "kcal": -72,
+          "protein": 0,
+          "carbs": 0,
+          "fat": -8,
+          "fiber": 0
+        },
+        "bounds": {
+          "min": {
+            "kcal": -99,
+            "protein": 0,
+            "carbs": 0,
+            "fat": -11,
+            "fiber": 0
+          },
+          "max": {
+            "kcal": -45,
+            "protein": 0,
+            "carbs": 0,
+            "fat": -5,
+            "fiber": 0
+          }
+        },
+        "priceDelta": 0,
+        "addedAllergens": [],
+        "veg": true,
+        "jain": true
+      }
+    ],
+    "active": true,
+    "restaurantActive": true,
+    "nutrition": {
+      "kcal": 320,
+      "protein": 20,
+      "carbs": 42,
+      "fat": 8,
+      "fiber": 8
+    }
+  },
+  {
+    "id": "idli-sambar",
+    "name": "Idli & sambar",
+    "restaurantId": "south-street",
+    "restaurant": "South Street",
+    "category": "Breakfast",
+    "price": 89,
+    "serving": "3 idlis + sambar",
+    "confidence": "estimated",
+    "veg": true,
+    "jain": false,
+    "allergens": [
+      "mustard"
+    ],
+    "allergensKnown": true,
+    "description": "Steamed rice cakes with lentil stew.",
+    "modifiers": [],
+    "active": true,
+    "restaurantActive": true,
+    "nutrition": {
+      "kcal": 315,
+      "protein": 11,
+      "carbs": 56,
+      "fat": 5,
+      "fiber": 6
+    }
+  },
+  {
+    "id": "masala-dosa",
+    "name": "Masala dosa",
+    "restaurantId": "south-street",
+    "restaurant": "South Street",
+    "category": "Breakfast",
+    "price": 119,
+    "serving": "1 dosa",
+    "confidence": "estimated",
+    "veg": true,
+    "jain": false,
+    "allergens": [
+      "mustard"
+    ],
+    "allergensKnown": true,
+    "description": "Crisp dosa with spiced potato filling.",
+    "modifiers": [
+      {
+        "id": "less-oil",
+        "label": "Less oil, where available",
+        "group": "cooking",
+        "delta": {
+          "kcal": -72,
+          "protein": 0,
+          "carbs": 0,
+          "fat": -8,
+          "fiber": 0
+        },
+        "bounds": {
+          "min": {
+            "kcal": -99,
+            "protein": 0,
+            "carbs": 0,
+            "fat": -11,
+            "fiber": 0
+          },
+          "max": {
+            "kcal": -45,
+            "protein": 0,
+            "carbs": 0,
+            "fat": -5,
+            "fiber": 0
+          }
+        },
+        "priceDelta": 0,
+        "addedAllergens": [],
+        "veg": true,
+        "jain": true
+      }
+    ],
+    "active": true,
+    "restaurantActive": true,
+    "nutrition": {
+      "kcal": 490,
+      "protein": 11,
+      "carbs": 72,
+      "fat": 17,
+      "fiber": 6
+    }
+  },
+  {
+    "id": "egg-bhurji",
+    "name": "Egg bhurji",
+    "restaurantId": "green-bowl",
+    "restaurant": "Green Bowl",
+    "category": "Add-on",
+    "price": 99,
+    "serving": "2 eggs",
+    "confidence": "exact",
+    "veg": false,
+    "jain": false,
+    "allergens": [
+      "egg"
+    ],
+    "allergensKnown": true,
+    "description": "Scrambled eggs and spices.",
+    "modifiers": [
+      {
+        "id": "less-oil",
+        "label": "Less oil, where available",
+        "group": "cooking",
+        "delta": {
+          "kcal": -72,
+          "protein": 0,
+          "carbs": 0,
+          "fat": -8,
+          "fiber": 0
+        },
+        "bounds": {
+          "min": {
+            "kcal": -99,
+            "protein": 0,
+            "carbs": 0,
+            "fat": -11,
+            "fiber": 0
+          },
+          "max": {
+            "kcal": -45,
+            "protein": 0,
+            "carbs": 0,
+            "fat": -5,
+            "fiber": 0
+          }
+        },
+        "priceDelta": 0,
+        "addedAllergens": [],
+        "veg": true,
+        "jain": true
+      }
+    ],
+    "active": true,
+    "restaurantActive": true,
+    "nutrition": {
+      "kcal": 220,
+      "protein": 15,
+      "carbs": 5,
+      "fat": 16,
+      "fiber": 1
+    }
+  },
+  {
+    "id": "curd",
+    "name": "Plain curd",
+    "restaurantId": "campus-kitchen",
+    "restaurant": "Campus Kitchen",
+    "category": "Add-on",
+    "price": 39,
+    "serving": "150 g",
+    "confidence": "exact",
+    "veg": true,
+    "jain": true,
+    "allergens": [
+      "milk"
+    ],
+    "allergensKnown": true,
+    "description": "Unsweetened plain dahi.",
+    "modifiers": [],
+    "active": true,
+    "restaurantActive": true,
+    "nutrition": {
+      "kcal": 94,
+      "protein": 6,
+      "carbs": 7,
+      "fat": 4,
+      "fiber": 0
+    }
+  },
+  {
+    "id": "chicken-side",
+    "name": "Grilled chicken bites",
+    "restaurantId": "tandoor-&-co.",
+    "restaurant": "Tandoor & Co.",
+    "category": "Add-on",
+    "price": 109,
+    "serving": "90 g",
+    "confidence": "exact",
+    "veg": false,
+    "jain": false,
+    "allergens": [
+      "milk"
+    ],
+    "allergensKnown": true,
+    "description": "A small side of grilled chicken.",
+    "modifiers": [],
+    "active": true,
+    "restaurantActive": true,
+    "nutrition": {
+      "kcal": 145,
+      "protein": 24,
+      "carbs": 2,
+      "fat": 5,
+      "fiber": 0
+    }
+  },
+  {
+    "id": "sprout-salad",
+    "name": "Sprout salad",
+    "restaurantId": "green-bowl",
+    "restaurant": "Green Bowl",
+    "category": "Add-on",
+    "price": 89,
+    "serving": "140 g",
+    "confidence": "mapped",
+    "veg": true,
+    "jain": false,
+    "allergens": [],
+    "allergensKnown": true,
+    "description": "Moong sprouts, cucumber and lemon.",
+    "modifiers": [],
+    "active": true,
+    "restaurantActive": true,
+    "nutrition": {
+      "kcal": 124,
+      "protein": 9,
+      "carbs": 18,
+      "fat": 2,
+      "fiber": 6
+    }
+  },
+  {
+    "id": "tofu-bites",
+    "name": "Grilled tofu bites",
+    "restaurantId": "green-bowl",
+    "restaurant": "Green Bowl",
+    "category": "Add-on",
+    "price": 119,
+    "serving": "100 g",
+    "confidence": "mapped",
+    "veg": true,
+    "jain": true,
+    "allergens": [
+      "soy"
+    ],
+    "allergensKnown": true,
+    "description": "Tofu with a light spice rub.",
+    "modifiers": [],
+    "active": true,
+    "restaurantActive": true,
+    "nutrition": {
+      "kcal": 150,
+      "protein": 17,
+      "carbs": 4,
+      "fat": 8,
+      "fiber": 2
+    }
+  },
+  {
+    "id": "paneer-wrap",
+    "name": "Paneer wrap",
+    "restaurantId": "tandoor-&-co.",
+    "restaurant": "Tandoor & Co.",
+    "category": "Wrap",
+    "price": 149,
+    "serving": "1 wrap",
+    "confidence": "mapped",
+    "veg": true,
+    "jain": false,
+    "allergens": [
+      "milk",
+      "wheat"
+    ],
+    "allergensKnown": true,
+    "description": "Paneer and vegetables in a wheat wrap.",
+    "modifiers": [
+      {
+        "id": "extra-sauce",
+        "label": "Extra creamy sauce",
+        "group": "sauce",
+        "delta": {
+          "kcal": 85,
+          "protein": 1,
+          "carbs": 4,
+          "fat": 7,
+          "fiber": 0
+        },
+        "bounds": {
+          "min": {
+            "kcal": 70,
+            "protein": 0.5,
+            "carbs": 3,
+            "fat": 5,
+            "fiber": 0
+          },
+          "max": {
+            "kcal": 100,
+            "protein": 1.5,
+            "carbs": 5,
+            "fat": 9,
+            "fiber": 0
+          }
+        },
+        "priceDelta": 15,
+        "addedAllergens": [
+          "milk"
+        ],
+        "veg": true,
+        "jain": true
+      }
+    ],
+    "active": true,
+    "restaurantActive": true,
+    "nutrition": {
+      "kcal": 455,
+      "protein": 22,
+      "carbs": 48,
+      "fat": 20,
+      "fiber": 5
+    }
+  },
+  {
+    "id": "poha",
+    "name": "Poha",
+    "restaurantId": "south-street",
+    "restaurant": "South Street",
+    "category": "Breakfast",
+    "price": 69,
+    "serving": "1 bowl",
+    "confidence": "estimated",
+    "veg": true,
+    "jain": false,
+    "allergens": [
+      "peanut",
+      "mustard"
+    ],
+    "allergensKnown": true,
+    "description": "Flattened rice with peanuts.",
+    "modifiers": [],
+    "active": true,
+    "restaurantActive": true,
+    "fallbackNutrition": {
+      "kcal": 285,
+      "protein": 7,
+      "carbs": 48,
+      "fat": 8,
+      "fiber": 4
+    }
+  },
+  {
+    "id": "unknown-special",
+    "name": "Daily special",
+    "restaurantId": "campus-kitchen",
+    "restaurant": "Campus Kitchen",
+    "category": "Special",
+    "price": 99,
+    "serving": "1 plate",
+    "confidence": "estimated",
+    "veg": false,
+    "jain": false,
+    "allergens": [],
+    "allergensKnown": false,
+    "description": "Nutrition and ingredients unavailable.",
+    "modifiers": [],
+    "active": true,
+    "restaurantActive": true
+  },
+  {
+    "id": "offline-momos",
+    "name": "Steamed momos",
+    "restaurantId": "closed-caf\u00e9",
+    "restaurant": "Closed Caf\u00e9",
+    "category": "Snack",
+    "price": 99,
+    "serving": "6 pieces",
+    "confidence": "mapped",
+    "veg": true,
+    "jain": false,
+    "allergens": [
+      "wheat"
+    ],
+    "allergensKnown": true,
+    "description": "Steamed vegetable dumplings.",
+    "modifiers": [],
+    "active": true,
+    "restaurantActive": false,
+    "nutrition": {
+      "kcal": 330,
+      "protein": 12,
+      "carbs": 55,
+      "fat": 7,
+      "fiber": 3
+    }
+  }
+]

@@ -1,0 +1,11 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>MacroFit • PEC Chandigarh</title><link rel="stylesheet" href="style.css"><script src="app.js" defer></script></head>
+<body><header><div class="wrap row"><div class="brand"><span class="brandmark"><i></i></span>Macro<span>Fit</span></div><span class="campus">PEC Chandigarh</span><nav><button onclick="research()">Campus test</button><button onclick="logs()">Meal log</button><button class="dark" id="bag" onclick="cart()"></button></nav></div></header>
+<main class="wrap">
+<div class="row intro"><h1>What’s for dinner?</h1><button class="light" onclick="logs()">＋ Log a mess meal</button></div>
+<section id="bar"></section>
+<div class="row controls"><div class="chips" id="filters"></div><button class="plain" id="sort" onclick="cheap=!cheap;render()"></button></div>
+<div id="menu" class="menu"></div>
+<footer><a style="font-weight:700;color:#b63a09" href="walkthrough.mp4">Watch the demo walkthrough</a> · Team blud booster<br>Independent student prototype for Punjab Engineering College, Chandigarh. Prices, fees, nutrition and menus are simulated. No orders or payments are processed. <button class="link" onclick="resetDemo()">Reset demo</button></footer>
+</main>
+<dialog id="sheet"><div id="inner"></div></dialog><div id="toast" role="status"></div>
+</body></html>
